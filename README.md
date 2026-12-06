@@ -11,7 +11,7 @@ Sonawave 홈페이지 소스입니다. GitHub Pages로 배포되는 정적 사�
 | 섹션 | 내용 |
 | --- | --- |
 | Hero | 로고와 슬로건 |
-| 앱 | ADSFile, ADS Player, Golf Form Caddie 요약 |
+| 앱 | ADSFile, ADS Player, Golf Form Caddie, Golf Shot Counter 요약 |
 | 사업 영역 | Google Play 앱 개발·배포, Apple App Store 앱 개발·배포, 통신판매업·전자상거래, 소프트웨어 개발 및 기술 서비스 |
 | 사업자 정보 | 전자상거래법 표시 항목 |
 | 문의 | 메일, GitHub |

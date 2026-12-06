@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golf Shot Counter — 골프 타수와 샷 비거리 기록</title>
+<meta name="description" content="치기 직전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다. iPhone과 Apple Watch에서 쓰는 골프 타수 카운터입니다.">
+<meta name="theme-color" content="#0f3fb0">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Golf Shot Counter">
+<meta property="og:description" content="타수 카운트와 샷 비거리 측정을 버튼 하나로. iPhone · Apple Watch">
+<meta property="og:image" content="assets/hero.jpg">
+</head>
+<body class="page-wide">
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../">
+      <img src="../images/sonawave_logo.png" alt="">
+      <span>Sonawave</span>
+    </a>
+    <nav class="nav-links">
+      <a href="./">소개 · About</a>
+      <a href="support.html">지원 · Support</a>
+      <a href="privacy.html">개인정보 · Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section class="hero">
+      <img class="app-icon" src="assets/icon.png" alt="Golf Shot Counter">
+      <h1>Golf Shot Counter</h1>
+      <p class="tagline" data-t="tagline">치기 직전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다. iPhone과 Apple Watch에서 씁니다.</p>
+      <p class="coming" data-t="coming">App Store 출시 준비 중</p>
+    </section>
+
+    <img class="hero-shot" src="assets/hero.jpg" alt="">
+
+    <div class="langbar">
+      <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
+      <button type="button" data-lang="en" aria-pressed="false">English</button>
+    </div>
+
+    <!-- ================= 한국어 ================= -->
+    <section data-body="ko">
+
+      <h2>스코어카드를 꺼내지 않아도 됩니다</h2>
+      <p>공 옆에 서서 치기 직전에 버튼을 한 번 누릅니다. 그것으로 타수가 올라가고, 그 자리가 샷 위치로 기록됩니다. 다음 샷을 누르는 순간 직전 샷의 비거리가 확정되므로 거리를 재려고 따로 할 일이 없습니다.</p>
+
+      <div class="pillars">
+        <div class="pillar">
+          <span class="n">1</span>
+          <h3>타수 카운트</h3>
+          <p>홀마다 SHOT과 PUTT를 따로 셉니다. 버튼은 대각선으로 나뉘어 왼쪽 위(+)는 타를 더하고 오른쪽 아래(−)는 잘못 누른 타를 지웁니다.</p>
+        </div>
+        <div class="pillar">
+          <span class="n">2</span>
+          <h3>샷 비거리</h3>
+          <p>친 지점에서 지금 위치까지의 거리를 걸어가는 동안 실시간으로 보여 주고, 다음 타를 누르면 비거리로 확정합니다.</p>
+        </div>
+        <div class="pillar">
+          <span class="n">3</span>
+          <h3>라운드 기록</h3>
+          <p>라운드를 마치면 홀별 스코어카드와 샷별 클럽·거리가 저장됩니다. Apple Watch에서 센 라운드는 iPhone으로 자동 전송됩니다.</p>
+        </div>
+      </div>
+
+      <h2>화면으로 보기</h2>
+      <div class="shots">
+        <img src="assets/shot-counter-ko.jpg" alt="iPhone 카운터 화면" loading="lazy">
+        <img src="assets/shot-round-detail-ko.jpg" alt="라운드 상세와 샷 지도" loading="lazy">
+        <img src="assets/shot-club-stats-ko.jpg" alt="클럽별 비거리" loading="lazy">
+        <img src="assets/shot-rounds-ko.jpg" alt="라운드 목록" loading="lazy">
+        <img src="assets/shot-tutorial-ko.jpg" alt="사용법 안내: SHOT과 PUTT" loading="lazy">
+        <img src="assets/shot-tutorial-unit-ko.jpg" alt="사용법 안내: 거리 단위" loading="lazy">
+      </div>
+      <p class="scroll-hint">← 좌우로 밀어서 더 보기 →</p>
+
+      <h2>Apple Watch</h2>
+      <p>손목에서 바로 셉니다. 라운드를 골프 운동으로 기록해 손목을 내려도 앱과 GPS가 계속 동작하고, 라운드는 건강 앱에 골프 운동과 이동 경로로 저장됩니다. watchOS 11 이상에서는 손가락 더블탭으로 SHOT을 누를 수 있습니다.</p>
+      <div class="shots watch">
+        <img src="assets/watch-counter-ko.png" alt="Apple Watch 카운터" loading="lazy">
+        <img src="assets/watch-start-ko.png" alt="Apple Watch 시작 화면" loading="lazy">
+      </div>
+      <ul>
+        <li>워치 페이스 컴플리케이션에서 앱을 바로 열기</li>
+        <li>버튼마다 진동 피드백</li>
+        <li>배터리가 부족하면 "임시 저장"으로 진행 중인 라운드를 iPhone에 넘겨 같은 홀, 같은 타수에서 이어서 기록</li>
+      </ul>
+
+      <h2>비거리 측정 방식</h2>
+      <ul>
+        <li>SHOT을 누른 위치와 다음 SHOT 또는 PUTT를 누른 위치 사이의 직선거리를 잽니다</li>
+        <li>기압 고도계로 두 지점의 높이 차이를 재고, 오르막·내리막을 반영한 평지 환산 거리를 함께 보여 줍니다</li>
+        <li>거리 숫자를 누르면 미터와 야드가 바뀝니다</li>
+        <li>위치 아이콘 색으로 GPS 신호 상태를 알려 줍니다 (초록 = 정확도 15m 이내, 주황 = 약함, 빨강 = 수신 없음)</li>
+      </ul>
+      <div class="note">
+        <p>거리는 스마트폰·워치의 GPS로 잰 값이라 수 미터의 오차가 있을 수 있습니다. 공이 굴러간 거리까지 포함한 값이며, 레이저 거리측정기를 대신하지 않습니다.</p>
+      </div>
+
+      <h2>클럽과 통계</h2>
+      <ul>
+        <li>샷마다 클럽을 한 번 눌러 기록 (선택 사항). 기본 18개에 원하는 클럽을 추가할 수 있습니다</li>
+        <li>클럽별 평지 환산 평균, 실측 평균, 최장 거리, 샷 수</li>
+        <li>위성 지도 위에 홀별 샷 위치와 궤적 표시</li>
+        <li>라운드를 이미지(JPG)나 표(CSV)로 내보내기</li>
+      </ul>
+
+      <h2>무료와 프리미엄</h2>
+      <p>타수를 세고 기록하는 기능은 모두 무료입니다. 프리미엄은 한 번만 결제하면 되고 구독이 아닙니다. Apple Watch 앱은 구매 여부와 관계없이 모든 기능이 동작합니다.</p>
+      <div class="free">
+        <div class="card">
+          <span class="badge g">무료</span>
+          <h3>기록에 필요한 모든 것</h3>
+          <ul>
+            <li>SHOT · PUTT · 벌타 카운트</li>
+            <li>샷 비거리 측정과 클럽 선택</li>
+            <li>Apple Watch 앱과 iPhone 전송</li>
+            <li>라운드 저장, 가장 최근 라운드 상세 열람</li>
+            <li>샘플 라운드로 모든 화면 미리보기</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="badge">프리미엄 · 1회 구매</span>
+          <h3>지난 라운드를 더 깊이</h3>
+          <ul>
+            <li>클럽별 비거리 통계</li>
+            <li>라운드 상세의 샷 지도</li>
+            <li>샷별 높이 차이와 평지 환산 거리</li>
+            <li>지난 모든 라운드의 상세 열람</li>
+            <li>라운드 내보내기 (JPG · CSV)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="note">
+        <p>프리미엄을 구매하기 전에 기록한 라운드도 클럽·위치·높이가 모두 저장되어 있어, 구매하면 전부 열립니다.</p>
+      </div>
+
+      <h2>개인정보</h2>
+      <ul>
+        <li>회원가입도 로그인도 없습니다</li>
+        <li>라운드 기록은 기기 안에만 저장됩니다. 저희가 운영하는 서버가 없습니다</li>
+        <li>위치는 샷 위치 기록과 비거리 계산에만 쓰입니다</li>
+        <li>광고와 외부 분석 도구가 없습니다</li>
+      </ul>
+      <div class="cta">
+        <a class="btn btn-ghost" href="privacy.html">개인정보 처리방침</a>
+        <a class="btn btn-ghost" href="support.html">지원 및 문의</a>
+      </div>
+
+      <h2>사양</h2>
+      <table class="spec">
+        <tr><th>지원 기기</th><td>iPhone (iOS 17.0 이상)</td></tr>
+        <tr><th>Apple Watch</th><td>watchOS 10.0 이상 · 없어도 iPhone만으로 사용 가능</td></tr>
+        <tr><th>언어</th><td>한국어, 영어, 일본어, 중국어(간체·번체)</td></tr>
+        <tr><th>필요 권한</th><td>위치 (샷 위치와 비거리) · 동작 및 피트니스 (높이 차이) · 건강 (Apple Watch의 골프 운동 기록)</td></tr>
+        <tr><th>가격</th><td>무료 · 프리미엄은 1회 구매 (구독 아님) · 광고 없음</td></tr>
+      </table>
+
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:hisona.developer@gmail.com?subject=Golf%20Shot%20Counter%20문의">문의하기</a>
+      </div>
+    </section>
+
+    <!-- ================= English ================= -->
+    <section data-body="en" hidden>
+
+      <h2>Leave the scorecard in the cart</h2>
+      <p>Stand by your ball and tap once just before you hit. That adds the stroke and marks where you played from. The moment you tap for your next shot, the previous shot's distance is recorded, so there is nothing extra to do to measure it.</p>
+
+      <div class="pillars">
+        <div class="pillar">
+          <span class="n">1</span>
+          <h3>Stroke counting</h3>
+          <p>SHOT and PUTT are counted separately for each hole. Each button is split along its diagonal: the upper left (+) adds a stroke, the lower right (−) removes one tapped by mistake.</p>
+        </div>
+        <div class="pillar">
+          <span class="n">2</span>
+          <h3>Shot distance</h3>
+          <p>As you walk, the distance from where you hit is shown live. Your next tap records it as the shot's distance.</p>
+        </div>
+        <div class="pillar">
+          <span class="n">3</span>
+          <h3>Round history</h3>
+          <p>When the round ends, the hole-by-hole scorecard and each shot's club and distance are saved. Rounds counted on Apple Watch transfer to iPhone automatically.</p>
+        </div>
+      </div>
+
+      <h2>Screens</h2>
+      <div class="shots">
+        <img src="assets/shot-counter-en.jpg" alt="Counter on iPhone" loading="lazy">
+        <img src="assets/shot-round-detail-en.jpg" alt="Round detail with shot map" loading="lazy">
+        <img src="assets/shot-club-stats-en.jpg" alt="Club distances" loading="lazy">
+        <img src="assets/shot-rounds-en.jpg" alt="Round list" loading="lazy">
+        <img src="assets/shot-tutorial-en.jpg" alt="How to use: SHOT and PUTT" loading="lazy">
+        <img src="assets/shot-tutorial-unit-en.jpg" alt="How to use: distance unit" loading="lazy">
+      </div>
+      <p class="scroll-hint">← swipe for more →</p>
+
+      <h2>Apple Watch</h2>
+      <p>Count right from your wrist. The round runs as a golf workout, so the app and GPS keep working with your wrist down, and the round is saved to the Health app as a golf workout with its route. On watchOS 11 or later, a double tap of your fingers presses SHOT.</p>
+      <div class="shots watch">
+        <img src="assets/watch-counter-en.png" alt="Counter on Apple Watch" loading="lazy">
+        <img src="assets/watch-start-en.png" alt="Start screen on Apple Watch" loading="lazy">
+      </div>
+      <ul>
+        <li>Open the app straight from a watch face complication</li>
+        <li>Haptic feedback on every button</li>
+        <li>Battery running low? "Save Draft" hands the round in progress to your iPhone, where you continue from the same hole and stroke</li>
+      </ul>
+
+      <h2>How distance is measured</h2>
+      <ul>
+        <li>The straight-line distance between where you tapped SHOT and where you tapped the next SHOT or PUTT</li>
+        <li>The barometric altimeter measures the height difference between the two spots, and a level-ground distance adjusted for uphill and downhill is shown alongside</li>
+        <li>Tap the distance to switch between meters and yards</li>
+        <li>The location icon's color shows GPS signal quality (green = within 15 m, orange = weak, red = no signal)</li>
+      </ul>
+      <div class="note">
+        <p>Distances come from your phone's or watch's GPS and can be off by a few meters. They include roll, and are not a replacement for a laser rangefinder.</p>
+      </div>
+
+      <h2>Clubs and statistics</h2>
+      <ul>
+        <li>Record the club for each shot with one tap (optional). Add your own clubs to the 18 built in</li>
+        <li>Per club: level-ground average, measured average, longest shot, and shot count</li>
+        <li>Shot positions and paths for every hole on a satellite map</li>
+        <li>Export a round as a picture (JPG) or a table (CSV)</li>
+      </ul>
+
+      <h2>Free and Premium</h2>
+      <p>Everything needed to count and record is free. Premium is a one-time purchase, not a subscription. The Apple Watch app works in full whether or not you have purchased it.</p>
+      <div class="free">
+        <div class="card">
+          <span class="badge g">Free</span>
+          <h3>Everything for recording</h3>
+          <ul>
+            <li>SHOT, PUTT, and penalty counting</li>
+            <li>Shot distance and club selection</li>
+            <li>Apple Watch app and transfer to iPhone</li>
+            <li>Saved rounds, with full detail for your most recent round</li>
+            <li>A sample round that previews every screen</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="badge">Premium · one-time purchase</span>
+          <h3>Go deeper into past rounds</h3>
+          <ul>
+            <li>Club distance statistics</li>
+            <li>Shot map in round detail</li>
+            <li>Height change and level-ground distance for each shot</li>
+            <li>Full detail for every past round</li>
+            <li>Round export (JPG, CSV)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="note">
+        <p>Rounds recorded before you purchase Premium keep their clubs, locations, and heights, so all of them open in full once you do.</p>
+      </div>
+
+      <h2>Privacy</h2>
+      <ul>
+        <li>No account, no sign-in</li>
+        <li>Rounds stay on your devices. We operate no server</li>
+        <li>Location is used only to record shot positions and calculate distance</li>
+        <li>No ads and no third-party analytics</li>
+      </ul>
+      <div class="cta">
+        <a class="btn btn-ghost" href="privacy.html">Privacy Policy</a>
+        <a class="btn btn-ghost" href="support.html">Support</a>
+      </div>
+
+      <h2>Specifications</h2>
+      <table class="spec">
+        <tr><th>Supported devices</th><td>iPhone (iOS 17.0 or later)</td></tr>
+        <tr><th>Apple Watch</th><td>watchOS 10.0 or later · optional, the iPhone app works on its own</td></tr>
+        <tr><th>Languages</th><td>Korean, English, Japanese, Chinese (Simplified, Traditional)</td></tr>
+        <tr><th>Permissions</th><td>Location (shot positions and distance) · Motion &amp; Fitness (height change) · Health (golf workout on Apple Watch)</td></tr>
+        <tr><th>Price</th><td>Free · Premium is a one-time purchase (no subscription) · No ads</td></tr>
+      </table>
+
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:hisona.developer@gmail.com?subject=Golf%20Shot%20Counter%20Inquiry">Contact us</a>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><strong style="color:var(--text)">Sonawave</strong> — Smart Apps, Better Life</span>
+    <a href="mailto:hisona.developer@gmail.com">hisona.developer@gmail.com</a>
+    <span class="copy">© 2026 Sonawave. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var T = {
+    ko: {
+      lang:"ko",
+      tagline:"치기 직전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다. iPhone과 Apple Watch에서 씁니다.",
+      coming:"App Store 출시 준비 중"
+    },
+    en: {
+      lang:"en",
+      tagline:"Tap SHOT or PUTT just before you hit, and your strokes and shot distances are recorded. For iPhone and Apple Watch.",
+      coming:"Coming soon to the App Store"
+    }
+  };
+  var buttons = document.querySelectorAll(".langbar button");
+  function apply(lang){
+    document.querySelectorAll("[data-body]").forEach(function(s){
+      s.hidden = (s.getAttribute("data-body") !== lang);
+    });
+    buttons.forEach(function(b){
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-lang") === lang));
+    });
+    document.querySelectorAll("[data-t]").forEach(function(el){
+      var k = el.getAttribute("data-t");
+      if (T[lang][k]) el.textContent = T[lang][k];
+    });
+    document.documentElement.lang = T[lang].lang;
+    try { localStorage.setItem("gsc-lang", lang); } catch (e) {}
+  }
+  buttons.forEach(function(b){
+    b.addEventListener("click", function(){ apply(b.getAttribute("data-lang")); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem("gsc-lang"); } catch (e) {}
+  apply(saved || ((navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en"));
+})();
+</script>
+
+</body>
+</html>
