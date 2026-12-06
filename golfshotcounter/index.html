@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Golf Shot Counter — 골프 타수와 샷 비거리 기록</title>
-<meta name="description" content="치기 직전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다. iPhone과 Apple Watch에서 쓰는 골프 타수 카운터입니다.">
+<title>Golf Shot Counter — 골프장에서 재는 내 실제 비거리</title>
+<meta name="description" content="골프장에서 내 실제 비거리를 알아 가세요. 치기 직전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록되는 iPhone · Apple Watch 골프 타수 카운터입니다.">
 <meta name="theme-color" content="#0f3fb0">
 <link rel="icon" href="assets/icon.png">
 <link rel="stylesheet" href="style.css">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Golf Shot Counter">
-<meta property="og:description" content="타수 카운트와 샷 비거리 측정을 버튼 하나로. iPhone · Apple Watch">
+<meta property="og:description" content="골프장에서 재는 내 실제 비거리. 타수 카운트와 샷 비거리 측정을 버튼 하나로. iPhone · Apple Watch">
 <meta property="og:image" content="assets/hero.jpg">
 </head>
 <body class="page-wide">
@@ -35,7 +35,7 @@
     <section class="hero">
       <img class="app-icon" src="assets/icon.png" alt="Golf Shot Counter">
       <h1>Golf Shot Counter</h1>
-      <p class="tagline" data-t="tagline">치기 직전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다. iPhone과 Apple Watch에서 씁니다.</p>
+      <p class="tagline" data-t="tagline">골프장에서 내 실제 비거리를 알아 가세요. 치기 직전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다.</p>
       <p class="coming" data-t="coming">App Store 출시 준비 중</p>
     </section>
 
@@ -48,6 +48,17 @@
 
     <!-- ================= 한국어 ================= -->
     <section data-body="ko">
+
+      <h2>골프장에서 내 실제 비거리를 알아 가세요</h2>
+      <div class="lead">
+        <p>연습장이나 스크린에서 보던 숫자와 함께, 잔디 위에서 내가 실제로 보낸 거리도 알 수 있습니다.</p>
+      </div>
+      <p>연습장에서의 거리와 필드에서의 거리는 조금씩 다를 때가 많습니다. Golf Shot Counter는 라운드 중에 친 샷을 하나하나 재서 기록해 둡니다. 샷마다 클럽을 한 번 눌러 두면 라운드가 쌓일수록 클럽별 평균 비거리가 모이고, 다음 라운드에서 클럽을 고를 때 편하게 참고할 수 있습니다.</p>
+      <ul>
+        <li>친 자리에서 공이 멈춘 자리까지, 굴러간 거리를 포함한 거리를 잽니다</li>
+        <li>오르막·내리막에서 친 샷은 높이 차이를 반영한 평지 환산 거리도 함께 보여 줍니다</li>
+        <li>잘 맞은 샷뿐 아니라 모든 샷이 평균에 들어가, 코스에서 평소에 나오는 거리를 볼 수 있습니다</li>
+      </ul>
 
       <h2>스코어카드를 꺼내지 않아도 됩니다</h2>
       <p>공 옆에 서서 치기 직전에 버튼을 한 번 누릅니다. 그것으로 타수가 올라가고, 그 자리가 샷 위치로 기록됩니다. 다음 샷을 누르는 순간 직전 샷의 비거리가 확정되므로 거리를 재려고 따로 할 일이 없습니다.</p>
@@ -170,6 +181,17 @@
 
     <!-- ================= English ================= -->
     <section data-body="en" hidden>
+
+      <h2>Get to know your real distances on the course</h2>
+      <div class="lead">
+        <p>Alongside the numbers you know from the range or a simulator, see the distances you actually hit on grass.</p>
+      </div>
+      <p>Distances at the range and on the course are often a little different. Golf Shot Counter measures and keeps a record of every shot you hit during a round. Tap the club once for each shot, and as your rounds add up an average distance builds for every club, a handy reference the next time you choose one.</p>
+      <ul>
+        <li>Measured from where you hit to where the ball stopped, roll included</li>
+        <li>Uphill and downhill shots also show a level-ground distance adjusted for the height change</li>
+        <li>Every shot counts toward the average, not only the good ones, so you can see the distance you usually get on the course</li>
+      </ul>
 
       <h2>Leave the scorecard in the cart</h2>
       <p>Stand by your ball and tap once just before you hit. That adds the stroke and marks where you played from. The moment you tap for your next shot, the previous shot's distance is recorded, so there is nothing extra to do to measure it.</p>
@@ -306,12 +328,12 @@
   var T = {
     ko: {
       lang:"ko",
-      tagline:"치기 직전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다. iPhone과 Apple Watch에서 씁니다.",
+      tagline:"골프장에서 내 실제 비거리를 알아 가세요. 치기 직전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다.",
       coming:"App Store 출시 준비 중"
     },
     en: {
       lang:"en",
-      tagline:"Tap SHOT or PUTT just before you hit, and your strokes and shot distances are recorded. For iPhone and Apple Watch.",
+      tagline:"Get to know your real distances on the course. Tap SHOT or PUTT just before you hit, and your strokes and shot distances are recorded.",
       coming:"Coming soon to the App Store"
     }
   };
