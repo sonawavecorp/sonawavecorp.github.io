@@ -36,7 +36,12 @@
       <img class="app-icon" src="assets/icon.png" alt="Golf Shot Counter">
       <h1>Golf Shot Counter</h1>
       <p class="tagline" data-t="tagline">골프장에서 내 실제 비거리를 알아 보세요. 샷을 하기 전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다.</p>
-      <p class="coming" data-t="coming">App Store 출시 준비 중</p>
+      <span class="store-badges" data-body="ko">
+        <a class="store-badge" href="https://apps.apple.com/app/golf-shot-counter/id6843636408"><img src="assets/badges/app-store-black-ko-kr.svg" alt="App Store에서 다운로드하기"></a>
+      </span>
+      <span class="store-badges" data-body="en" hidden>
+        <a class="store-badge" href="https://apps.apple.com/app/golf-shot-counter/id6843636408"><img src="assets/badges/app-store-black-en-us.svg" alt="Download on the App Store"></a>
+      </span>
     </section>
 
     <img class="hero-shot" src="assets/hero.jpg" alt="">
@@ -175,6 +180,7 @@
       </table>
 
       <div class="cta">
+        <a class="store-badge" href="https://apps.apple.com/app/golf-shot-counter/id6843636408"><img src="assets/badges/app-store-black-ko-kr.svg" alt="App Store에서 다운로드하기"></a>
         <a class="btn btn-primary" href="mailto:hisona.developer@gmail.com?subject=Golf%20Shot%20Counter%20문의">문의하기</a>
       </div>
     </section>
@@ -308,6 +314,7 @@
       </table>
 
       <div class="cta">
+        <a class="store-badge" href="https://apps.apple.com/app/golf-shot-counter/id6843636408"><img src="assets/badges/app-store-black-en-us.svg" alt="Download on the App Store"></a>
         <a class="btn btn-primary" href="mailto:hisona.developer@gmail.com?subject=Golf%20Shot%20Counter%20Inquiry">Contact us</a>
       </div>
     </section>
@@ -328,13 +335,11 @@
   var T = {
     ko: {
       lang:"ko",
-      tagline:"골프장에서 내 실제 비거리를 알아 보세요. 샷을 하기 전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다.",
-      coming:"App Store 출시 준비 중"
+      tagline:"골프장에서 내 실제 비거리를 알아 보세요. 샷을 하기 전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다."
     },
     en: {
       lang:"en",
-      tagline:"Find out your real distances on the course. Tap SHOT or PUTT before each shot, and your strokes and shot distances are recorded.",
-      coming:"Coming soon to the App Store"
+      tagline:"Find out your real distances on the course. Tap SHOT or PUTT before each shot, and your strokes and shot distances are recorded."
     }
   };
   var buttons = document.querySelectorAll(".langbar button");
