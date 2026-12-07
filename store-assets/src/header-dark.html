@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>Sonawave header dark</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:4096px;height:2304px;overflow:hidden}
+  body{background:#071327;position:relative}
+  svg.bg{position:absolute;inset:0;width:4096px;height:2304px;display:block}
+
+  /* 882x578 락업을 1420px 폭으로. 마크(0..382)는 원래 색, 워드마크+태그라인(383..577)은 흰색으로 반전 */
+  .lockup{
+    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:1250px;height:819.2px;
+  }
+  .lockup i{
+    display:block;width:1250px;
+    background-image:url(../sonawave-logo-transparent-882x578.png);
+    background-size:1250px 819.2px;
+    background-repeat:no-repeat;
+  }
+  .lockup .mark{height:542.8px;background-position:0 0}
+  .lockup .word{
+    height:276.4px;background-position:0 -542.8px;
+    filter:brightness(0) invert(1);      /* 알파는 유지한 채 흰색으로 */
+  }
+</style>
+</head>
+<body>
+
+<svg class="bg" viewBox="0 0 4096 2304" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0"    stop-color="#0a1b38"/>
+      <stop offset="0.45" stop-color="#071327"/>
+      <stop offset="1"    stop-color="#050d1c"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0"    stop-color="#35d2f0"/>
+      <stop offset="0.45" stop-color="#1fa8d8"/>
+      <stop offset="1"    stop-color="#1552c4"/>
+    </linearGradient>
+    <linearGradient id="brand2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0"    stop-color="#1552c4"/>
+      <stop offset="1"    stop-color="#35d2f0"/>
+    </linearGradient>
+
+    <radialGradient id="gCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2ec5e8" stop-opacity="0.50"/>
+      <stop offset="1" stop-color="#2ec5e8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1552c4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1552c4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0"    stop-color="#000000" stop-opacity="0"/>
+      <stop offset="0.62" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1"    stop-color="#000814" stop-opacity="0.55"/>
+    </radialGradient>
+
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="52"/>
+    </filter>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <rect width="4096" height="2304" fill="url(#bg)"/>
+
+  <ellipse cx="520"  cy="1960" rx="1600" ry="1050" fill="url(#gCyan)"/>
+  <ellipse cx="3680" cy="430"  rx="1550" ry="1000" fill="url(#gBlue)"/>
+
+  <!-- 흐르는 리본 -->
+  <g fill="none" stroke-linecap="round" filter="url(#soft)">
+    <path d="M -300 1620 C 560 1180, 1180 1980, 2080 1600 S 3480 1010, 4420 1340"
+          stroke="url(#brand)" stroke-width="260" opacity="0.34"/>
+    <path d="M -300 1920 C 700 1500, 1300 2260, 2260 1900 S 3600 1330, 4420 1660"
+          stroke="url(#brand2)" stroke-width="190" opacity="0.26"/>
+    <path d="M -300 540 C 620 220, 1260 860, 2180 520 S 3560 40, 4420 310"
+          stroke="url(#brand2)" stroke-width="210" opacity="0.22"/>
+  </g>
+
+  <!-- 빛나는 가는 선 -->
+  <g fill="none" stroke-linecap="round" filter="url(#glow)">
+    <path d="M -300 1700 C 600 1270, 1220 2060, 2140 1680 S 3520 1090, 4420 1410"
+          stroke="url(#brand)" stroke-width="9" opacity="0.85"/>
+    <path d="M -300 620 C 660 300, 1300 940, 2220 600 S 3600 120, 4420 390"
+          stroke="url(#brand2)" stroke-width="7" opacity="0.6"/>
+  </g>
+
+  <!-- 로고의 신호 호 -->
+  <g fill="none" stroke="url(#brand)" stroke-linecap="round" opacity="0.30" filter="url(#glow)">
+    <path d="M 3500 1880 A 430 430 0 0 0 3930 1450" stroke-width="20"/>
+    <path d="M 3500 2040 A 590 590 0 0 0 4090 1450" stroke-width="20"/>
+    <path d="M 3500 2200 A 750 750 0 0 0 4250 1450" stroke-width="20"/>
+  </g>
+
+  <rect width="4096" height="2304" fill="url(#vignette)"/>
+</svg>
+
+<div class="lockup">
+  <i class="mark"></i>
+  <i class="word"></i>
+</div>
+
+</body>
+</html>

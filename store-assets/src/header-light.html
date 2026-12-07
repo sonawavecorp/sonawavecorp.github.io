@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>Sonawave header</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:4096px;height:2304px;overflow:hidden}
+  body{
+    background:linear-gradient(152deg,#ffffff 0%,#f6fafd 38%,#e9f1f9 72%,#dfebf7 100%);
+    position:relative;
+  }
+  svg.bg{position:absolute;inset:0;width:4096px;height:2304px;display:block}
+  .logo{
+    position:absolute;left:50%;top:50%;
+    transform:translate(-50%,-50%);
+    width:1250px;height:819.2px;        /* 882x578 락업의 비율 유지 */
+    display:block;
+  }
+</style>
+</head>
+<body>
+
+<svg class="bg" viewBox="0 0 4096 2304" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0.35">
+      <stop offset="0"    stop-color="#2ec5e8"/>
+      <stop offset="0.45" stop-color="#1fa8d8"/>
+      <stop offset="1"    stop-color="#0f3fb0"/>
+    </linearGradient>
+    <linearGradient id="brand2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0"    stop-color="#0f3fb0"/>
+      <stop offset="0.55" stop-color="#1552c4"/>
+      <stop offset="1"    stop-color="#2ec5e8"/>
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2ec5e8" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#2ec5e8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#1552c4" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#1552c4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="clear" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0"   stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="0.6" stop-color="#ffffff" stop-opacity="0.72"/>
+      <stop offset="1"   stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="46"/>
+    </filter>
+    <filter id="softer" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="110"/>
+    </filter>
+  </defs>
+
+  <!-- 코너 쪽 넓은 색면: 가운데는 비워 둡니다 -->
+  <ellipse cx="420"  cy="1950" rx="1500" ry="1000" fill="url(#glowCyan)"/>
+  <ellipse cx="3760" cy="420"  rx="1450" ry="980"  fill="url(#glowBlue)"/>
+
+  <!-- 흐르는 리본 -->
+  <g fill="none" stroke-linecap="round" filter="url(#soft)">
+    <path d="M -300 1620 C 560 1180, 1180 1980, 2080 1600 S 3480 1010, 4420 1340"
+          stroke="url(#brand)" stroke-width="250" opacity="0.20"/>
+    <path d="M -300 1900 C 700 1480, 1300 2240, 2260 1880 S 3600 1310, 4420 1640"
+          stroke="url(#brand2)" stroke-width="180" opacity="0.15"/>
+    <path d="M -300 560 C 620 240, 1260 880, 2180 540 S 3560 60, 4420 330"
+          stroke="url(#brand2)" stroke-width="200" opacity="0.13"/>
+  </g>
+
+  <!-- 가는 강조선 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M -300 1700 C 600 1270, 1220 2060, 2140 1680 S 3520 1090, 4420 1410"
+          stroke="url(#brand)" stroke-width="10" opacity="0.40"/>
+    <path d="M -300 640 C 660 320, 1300 960, 2220 620 S 3600 140, 4420 410"
+          stroke="url(#brand2)" stroke-width="8" opacity="0.30"/>
+  </g>
+
+  <!-- 로고의 신호 호를 크게 반복 -->
+  <g fill="none" stroke="url(#brand)" stroke-linecap="round" opacity="0.17">
+    <path d="M 3480 1900 A 430 430 0 0 0 3910 1470" stroke-width="22"/>
+    <path d="M 3480 2060 A 590 590 0 0 0 4070 1470" stroke-width="22"/>
+    <path d="M 3480 2220 A 750 750 0 0 0 4230 1470" stroke-width="22"/>
+  </g>
+
+  <!-- 로고가 놓일 가운데를 다시 밝게 정리 -->
+  <ellipse cx="2048" cy="1152" rx="1500" ry="880" fill="url(#clear)" filter="url(#softer)"/>
+</svg>
+
+<img class="logo" src="../sonawave-logo-transparent-882x578.png" alt="Sonawave">
+
+</body>
+</html>
