@@ -28,7 +28,7 @@
   <div class="wrap">
     <div class="eyebrow">Golf Shot Counter</div>
     <h1 id="ttl">개인정보 처리방침</h1>
-    <p class="meta" id="eff">시행일: 2026년 12월 6일</p>
+    <p class="meta" id="eff">시행일: 2026년 12월 20일</p>
 
     <div class="langbar">
       <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
@@ -59,7 +59,8 @@
         <tr><th>권한</th><th>사용 목적</th></tr>
         <tr><td>위치 (앱을 사용하는 동안)</td><td>타를 누른 위치를 기록하고 샷 비거리를 계산. 라운드가 진행 중인 동안에는 화면이 꺼져 있어도 위치를 계속 받습니다</td></tr>
         <tr><td>동작 및 피트니스</td><td>기압 고도계로 샷 지점 사이의 높이 차이를 측정</td></tr>
-        <tr><td>건강 (Apple Watch)</td><td>라운드를 골프 운동과 이동 경로로 건강 앱에 저장. 운동 세션을 위해 심박수, 활동 에너지, 운동 기록을 읽습니다</td></tr>
+        <tr><td>건강 (Apple Watch)</td><td>라운드를 골프 운동과 이동 경로로 건강 앱에 저장. 운동 세션을 위해 운동 기록을 읽습니다. 심박수와 활동 에너지는 수집하지 않습니다</td></tr>
+        <tr><td>알림</td><td>라운드를 끝내지 않은 채 30분 동안 입력이 없을 때 기기에서 알려 줍니다. 서버에서 보내는 푸시 알림은 쓰지 않습니다</td></tr>
       </table>
       <p>위치는 라운드를 진행하는 동안에만 사용하며, 라운드를 마치면 수신을 멈춥니다. 모든 권한은 언제든 기기 설정에서 해제할 수 있습니다. 위치를 허용하지 않아도 타수는 셀 수 있지만 비거리는 기록되지 않습니다.</p>
 
@@ -131,7 +132,8 @@
         <tr><th>Permission</th><th>Purpose</th></tr>
         <tr><td>Location (While Using the App)</td><td>Record where each stroke was tapped and calculate shot distance. While a round is in progress, location continues to be received with the screen off</td></tr>
         <tr><td>Motion &amp; Fitness</td><td>Measure the height difference between shot positions with the barometric altimeter</td></tr>
-        <tr><td>Health (Apple Watch)</td><td>Save the round to the Health app as a golf workout with its route. Heart rate, active energy, and workouts are read for the workout session</td></tr>
+        <tr><td>Health (Apple Watch)</td><td>Save the round to the Health app as a golf workout with its route. Workouts are read for the workout session. Heart rate and active energy are not collected</td></tr>
+        <tr><td>Notifications</td><td>Remind you on the device when a round is left running with nothing counted for 30 minutes. No push notifications are sent from a server</td></tr>
       </table>
       <p>Location is used only while a round is in progress and stops when the round ends. Every permission can be revoked at any time in device settings. Without location access you can still count strokes, but distances are not recorded.</p>
 
@@ -192,8 +194,8 @@
 <script>
 (function(){
   var TITLES = {
-    ko: {t:"개인정보 처리방침", e:"시행일: 2026년 12월 6일", lang:"ko"},
-    en: {t:"Privacy Policy",   e:"Effective date: December 6, 2026", lang:"en"}
+    ko: {t:"개인정보 처리방침", e:"시행일: 2026년 12월 20일", lang:"ko"},
+    en: {t:"Privacy Policy",   e:"Effective date: December 20, 2026", lang:"en"}
   };
   var buttons = document.querySelectorAll(".langbar button");
   function apply(lang){
