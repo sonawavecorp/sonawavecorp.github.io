@@ -28,7 +28,7 @@
   <div class="wrap">
     <div class="eyebrow">Golf Shot Counter · Android</div>
     <h1 id="ttl">Android 개인정보 처리방침</h1>
-    <p class="meta" id="eff">시행일: 2026년 12월 16일</p>
+    <p class="meta" id="eff">시행일: 2026년 12월 20일</p>
 
     <div class="langbar">
       <button type="button" data-lang="ko" aria-pressed="true">한국어</button>
@@ -58,7 +58,7 @@
       <table>
         <tr><th>권한</th><th>사용 목적</th></tr>
         <tr><td>위치 (앱 사용 중에만 허용)</td><td>타를 누른 위치를 기록하고 샷 비거리를 계산. 라운드가 진행 중인 동안에는 화면이 꺼져 있어도 위치를 계속 받으며, 그동안 알림이 표시됩니다</td></tr>
-        <tr><td>알림</td><td>라운드가 진행 중임을 알리는 알림 표시</td></tr>
+        <tr><td>알림</td><td>라운드가 진행 중임을 알리는 알림 표시. 라운드를 끝내지 않은 채 30분 동안 입력이 없을 때에도 기기에서 알려 줍니다. 서버에서 보내는 푸시 알림은 쓰지 않습니다</td></tr>
         <tr><td>인터넷</td><td>샷 지도의 지도 이미지, 장소 이름, 프리미엄 구매 (4항)</td></tr>
       </table>
       <p>위치는 라운드를 진행하는 동안에만 사용하며, 라운드를 마치면 수신을 멈춥니다. 백그라운드 위치 권한은 요청하지 않습니다. 모든 권한은 언제든 기기 설정에서 해제할 수 있습니다. 위치를 허용하지 않아도 타수는 셀 수 있지만 비거리는 기록되지 않습니다. 높이 차이는 기기의 기압 센서로 측정하며 별도의 권한이 필요하지 않습니다. 앱은 건강 데이터를 읽거나 저장하지 않습니다.</p>
@@ -136,7 +136,7 @@
       <table>
         <tr><th>Permission</th><th>Purpose</th></tr>
         <tr><td>Location (only while using the app)</td><td>Record where each stroke was tapped and calculate shot distance. While a round is in progress, location continues to be received with the screen off, and a notification is shown during that time</td></tr>
-        <tr><td>Notifications</td><td>Show the notification that a round is in progress</td></tr>
+        <tr><td>Notifications</td><td>Show the notification that a round is in progress. The device also reminds you when a round is left running with nothing counted for 30 minutes. No push notifications are sent from a server</td></tr>
         <tr><td>Internet</td><td>Map imagery for the shot map, place names, and the Premium purchase (Section 4)</td></tr>
       </table>
       <p>Location is used only while a round is in progress and stops when the round ends. The App does not request background location permission. Every permission can be revoked at any time in device settings. Without location access you can still count strokes, but distances are not recorded. Height change is measured with the device's pressure sensor, which needs no permission. The App does not read or store health data.</p>
@@ -204,8 +204,8 @@
 <script>
 (function(){
   var TITLES = {
-    ko: {t:"Android 개인정보 처리방침", e:"시행일: 2026년 12월 16일", lang:"ko"},
-    en: {t:"Android Privacy Policy",   e:"Effective date: December 16, 2026", lang:"en"}
+    ko: {t:"Android 개인정보 처리방침", e:"시행일: 2026년 12월 20일", lang:"ko"},
+    en: {t:"Android Privacy Policy",   e:"Effective date: December 20, 2026", lang:"en"}
   };
   var buttons = document.querySelectorAll(".langbar button");
   function apply(lang){
