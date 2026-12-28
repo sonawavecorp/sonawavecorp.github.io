@@ -91,8 +91,12 @@ footer{border-top:1px solid var(--border);background:var(--bg-alt);padding:26px 
 .page-wide{--max:1040px}
 .hero{text-align:center;padding:10px 0 4px}
 .hero .app-icon{width:104px;height:104px;border-radius:24px;box-shadow:var(--shadow);display:block;margin:0 auto 18px}
+/* 한국어가 단어 중간에서 끊기지 않게 하고, 줄 길이를 고르게 나눕니다. 문구의 줄바꿈은 그대로 씁니다 */
+.hero p{word-break:keep-all;text-wrap:balance;white-space:pre-line}
 .hero h1{font-size:38px;margin:0 0 10px}
+.hero .slogan{font-size:24px;font-weight:700;margin:0 auto 8px;max-width:620px}
 .hero .tagline{font-size:18px;color:var(--text-dim);margin:0 auto;max-width:620px}
+.hero .how{font-size:15px;color:var(--text-dim);margin:8px auto 0;max-width:620px}
 /* Apple·Google 공식 배지 — 원본 비율 유지, 최소 높이 40px, 여백은 배지 높이의 1/4 이상.
    Google 배지 PNG 는 여백이 그려 넣어져 있고 그 비율이 ko/en 이 달라(250→192 / 250→168)
    그대로 쓰면 App Store 배지와 높이가 어긋납니다. 여백을 잘라낸 판본을 두고 간격은 여기서 줍니다. */
@@ -145,7 +149,9 @@ footer{border-top:1px solid var(--border);background:var(--bg-alt);padding:26px 
 .note p{margin:0;color:var(--text-dim)}
 @media (max-width:620px){
   .hero h1{font-size:30px}
+  .hero .slogan{font-size:20px}
   .hero .tagline{font-size:16px}
+  .hero .how{font-size:14px}
   .nav-links a{padding:6px 8px;font-size:13px}
   .spec th{width:auto}
   .spec th,.spec td{display:block;border-bottom:0;padding:6px 10px}

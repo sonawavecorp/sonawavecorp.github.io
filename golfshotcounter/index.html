@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Golf Shot Counter — 골프장에서 재는 내 실제 비거리</title>
-<meta name="description" content="골프장에서 내 실제 비거리를 알아 보세요. 샷을 하기 전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록되는 골프 타수 카운터입니다. iPhone · Apple Watch, Android · Wear OS.">
+<meta name="description" content="스코어만 남기기엔 아까운 라운드. 샷마다의 비거리와 홀마다의 공략까지 함께 가져가세요. 샷을 하기 전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록되는 골프 타수 카운터입니다. iPhone · Apple Watch, Android · Wear OS.">
 <meta name="theme-color" content="#0f3fb0">
 <link rel="icon" href="assets/icon.png">
 <link rel="stylesheet" href="style.css">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Golf Shot Counter">
-<meta property="og:description" content="골프장에서 재는 내 실제 비거리. 타수 카운트와 샷 비거리 측정을 버튼 하나로. iPhone · Apple Watch · Android · Wear OS">
+<meta property="og:description" content="스코어만 남기기엔 아까운 라운드. 샷마다의 비거리와 홀마다의 공략까지 함께 가져가세요. iPhone · Apple Watch · Android · Wear OS">
 <meta property="og:image" content="assets/hero.jpg">
 </head>
 <body class="page-wide">
@@ -35,7 +35,10 @@
     <section class="hero">
       <img class="app-icon" src="assets/icon.png" alt="Golf Shot Counter">
       <h1>Golf Shot Counter</h1>
-      <p class="tagline" data-t="tagline">골프장에서 내 실제 비거리를 알아 보세요. 샷을 하기 전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다.</p>
+      <p class="slogan" data-t="slogan">스코어만 남기기엔 아까운 라운드.</p>
+      <p class="tagline" data-t="tagline">샷마다의 비거리와 홀마다의 공략까지 함께 가져가세요.
+오늘의 기록이 내일의 실력이 됩니다.</p>
+      <p class="how" data-t="how">샷을 하기 전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다.</p>
       <span class="store-badges" data-body="ko">
         <a class="store-badge" href="https://apps.apple.com/app/golf-shot-counter/id6843636408"><img src="assets/badges/app-store-black-ko-kr.svg" alt="App Store에서 다운로드하기"></a>
         <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.sonawave.golfcounter"><img src="assets/badges/google-play-ko.png" alt="Google Play에서 다운로드"></a>
@@ -357,11 +360,15 @@
   var T = {
     ko: {
       lang:"ko",
-      tagline:"골프장에서 내 실제 비거리를 알아 보세요. 샷을 하기 전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다."
+      slogan:"스코어만 남기기엔 아까운 라운드.",
+      tagline:"샷마다의 비거리와 홀마다의 공략까지 함께 가져가세요.\n오늘의 기록이 내일의 실력이 됩니다.",
+      how:"샷을 하기 전에 SHOT이나 PUTT를 누르기만 하면 타수와 샷 비거리가 기록됩니다."
     },
     en: {
       lang:"en",
-      tagline:"Find out your real distances on the course. Tap SHOT or PUTT before each shot, and your strokes and shot distances are recorded."
+      slogan:"Take home more than a score.",
+      tagline:"Keep every distance and how you played every hole.\nToday's record is tomorrow's better game.",
+      how:"Tap SHOT or PUTT before each shot, and your strokes and shot distances are recorded."
     }
   };
   var buttons = document.querySelectorAll(".langbar button");
